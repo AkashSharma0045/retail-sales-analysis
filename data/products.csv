@@ -1,0 +1,41 @@
+product_id,product_name,category,unit_price,unit_cost
+1,Wireless Earbuds,Electronics,2220.0,1491.35
+2,Smartwatch,Electronics,5940.0,4315.8
+3,Bluetooth Speaker,Electronics,8730.0,6224.8
+4,Power Bank,Electronics,9420.0,7607.12
+5,Webcam,Electronics,9560.0,7260.41
+6,Mechanical Keyboard,Electronics,9690.0,7653.84
+7,Gaming Mouse,Electronics,10470.0,7594.73
+8,USB-C Hub,Electronics,11740.0,8084.52
+9,Office Chair,Furniture,3740.0,3142.01
+10,Standing Desk,Furniture,9410.0,6916.68
+11,Bookshelf,Furniture,13310.0,10435.17
+12,Filing Cabinet,Furniture,14820.0,10490.85
+13,Monitor Stand,Furniture,17280.0,12575.9
+14,Sofa Chair,Furniture,18640.0,15339.77
+15,Study Table,Furniture,19920.0,16614.42
+16,Shoe Rack,Furniture,21430.0,18733.07
+17,Notebook Pack,Office Supplies,260.0,134.05
+18,Gel Pens Box,Office Supplies,350.0,201.22
+19,Stapler,Office Supplies,400.0,222.02
+20,Desk Organizer,Office Supplies,540.0,268.3
+21,Whiteboard,Office Supplies,610.0,350.65
+22,Printer Paper Ream,Office Supplies,750.0,428.04
+23,Sticky Notes,Office Supplies,760.0,386.17
+24,File Folders,Office Supplies,1030.0,508.05
+25,Cotton T-Shirt,Clothing,330.0,159.26
+26,Denim Jeans,Clothing,890.0,447.11
+27,Hoodie,Clothing,1140.0,484.69
+28,Formal Shirt,Clothing,3090.0,1299.7
+29,Running Shoes,Clothing,3170.0,1649.39
+30,Winter Jacket,Clothing,3260.0,1580.44
+31,Backpack,Clothing,3580.0,1796.24
+32,Sports Cap,Clothing,3610.0,1941.1
+33,Air Fryer,Home & Kitchen,520.0,361.44
+34,Mixer Grinder,Home & Kitchen,2130.0,1256.21
+35,Water Bottle,Home & Kitchen,2910.0,1629.34
+36,Dinner Set,Home & Kitchen,3820.0,2283.73
+37,Vacuum Cleaner,Home & Kitchen,4070.0,2441.64
+38,Electric Kettle,Home & Kitchen,5090.0,3372.26
+39,Cookware Set,Home & Kitchen,5140.0,3313.73
+40,Lunch Box,Home & Kitchen,5800.0,3962.92
